@@ -1,1 +1,2 @@
-# bakery
+# North Star Bakery Website
+A four page static website built for North Star Bakery using semantic HTML, a shared responsive CSS stylesheet, and original bakery media assets. The site helps neighborhood customers browse fresh breads and pastries, read the bakery story, and send special order requests through a validated contact form. All colors, typography, and layout rules live in one shared stylesheet so every page stays consistent across mobile and desktop screens.
